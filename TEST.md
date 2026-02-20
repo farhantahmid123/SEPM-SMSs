@@ -36,7 +36,7 @@ Full Spring context tests using H2 in-memory database.
 mvn test
 ```
 
-### 2. Run Only Unit Tests (hellllo Mockito!)
+### 2. Run Only Unit Tests (hellllo feature!)
 
 ```bash
 mvn test -Dtest="**.*ServiceTest"
