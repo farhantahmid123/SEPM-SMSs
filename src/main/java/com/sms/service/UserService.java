@@ -36,7 +36,7 @@ public class UserService {
     }
 
     public User findByEmail(String email) {
-        return userRepository.findByEmail(email).orElse(new User());
+        return userRepository.findByEmail(email).orElse(null);
     }
 
     public User findById(Long id) {

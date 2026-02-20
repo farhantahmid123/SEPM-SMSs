@@ -32,7 +32,7 @@ public class StudentController {
     public String home(Model model, Principal principal) {
         User user = userService.findByEmail(principal.getName());
         model.addAttribute("user", user);
-        return "student/home";
+        return "student/courses";
     }
 
     @GetMapping("/courses")
